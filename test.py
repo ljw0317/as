@@ -1,3 +1,3 @@
-ef hello():
- print("Hello, Lee JW!")
+def hello():
+ print("Hello, LJW!")
 hello()
